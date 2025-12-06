@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "994088288248",
+    "project_id": "coffee-hub777",
+    "storage_bucket": "coffee-hub777.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994088288248:android:492d946aeb5e6b14c8a00d",
+        "android_client_info": {
+          "package_name": "com.example.coffee2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQE8Y1wXmio7DVtKgBzLtBH8RIacJpkYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
